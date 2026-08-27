@@ -126,7 +126,7 @@ html[lang="zh-CN"] .footer .zh{display:block}html[lang="zh-CN"] .footer .en{disp
 <div class="container">
   <div class="search-wrap">
     <span class="icon">🔍</span>
-    <input type="text" id="search" placeholder="Search questions and answers..." oninput="filterFAQ(this.value)">
+    <input type="text" id="search" placeholder="Search questions..." oninput="filterFAQ(this.value)">
   </div>
   <div class="suggestions" id="suggestions"></div>
   <div id="faq-root"></div>
@@ -199,7 +199,7 @@ function renderFAQ(data) {
       let sid = item.id.slice(1);
       let rc = item.rarity === 'ssr' ? 'ssr' : '';
       let qe = esc(item.q);
-      html += '<div class="item" id="faq-' + item.id + '" data-id="' + item.id + '" data-q="' + qe + '" data-search="' + esc((item.q + ' ' + item.a + ' ' + cat.name).toLowerCase()) + '"><div class="item-header" onclick="toggleBody(this)"><span class="q-num">' + sid + '</span><span class="q-text">' + qe + '</span><span class="rarity-tag ' + rc + '">' + item.rarity.toUpperCase() + '</span></div><div class="item-body">' + fmtAnswer(item.a) + '</div></div>';
+      html += '<div class="item" id="faq-' + item.id + '" data-id="' + item.id + '" data-q="' + qe + '" data-search="' + esc(item.q.toLowerCase()) + '"><div class="item-header" onclick="toggleBody(this)"><span class="q-num">' + sid + '</span><span class="q-text">' + qe + '</span><span class="rarity-tag ' + rc + '">' + item.rarity.toUpperCase() + '</span></div><div class="item-body">' + fmtAnswer(item.a) + '</div></div>';
     });
     html += '</div>';
   });
@@ -218,7 +218,7 @@ function switchLang(lang) {
   document.getElementById('header-sub').textContent = lang === 'zh' ? '✦ KOC 常见问题 ✦' : '✦ KOC Frequently Asked Questions ✦';
   document.querySelector('.footer .zh').style.display = lang === 'zh' ? 'block' : 'none';
   document.querySelector('.footer .en').style.display = lang === 'en' ? 'block' : 'none';
-  document.getElementById('search').placeholder = lang === 'zh' ? '搜索问题和答案...' : 'Search questions and answers...';
+  document.getElementById('search').placeholder = lang === 'zh' ? '搜索问题...' : 'Search questions...';
   let data = lang === 'zh' ? ZH_DATA : EN_DATA;
   renderFAQ(data);
   let val = document.getElementById('search').value;
