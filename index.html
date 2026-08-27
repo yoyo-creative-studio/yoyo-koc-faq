@@ -54,12 +54,15 @@ button,input{font:inherit}
 .search-wrap input{width:100%;height:48px;padding:10px 14px 10px 46px;background:var(--bg2);border:2px dashed var(--pink);border-radius:0;color:var(--ink);font-size:14px;outline:none}
 .search-wrap input:focus{background:#fff;border-color:var(--hot);box-shadow:inset 0 0 0 3px var(--light)}
 .search-wrap .icon{position:absolute;left:17px;top:50%;transform:translateY(-50%);font-size:18px;filter:drop-shadow(2px 2px 0 #fff);pointer-events:none}
-.suggestions{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 24px;justify-content:center}
-.suggestions .chip{padding:7px 11px;background:var(--paper);border:2px solid var(--line);border-radius:0;box-shadow:3px 3px 0 var(--pink);color:var(--ink-soft);font-family:var(--ui);font-size:12px;font-weight:700;line-height:1.35;cursor:pointer;transition:transform .1s,box-shadow .1s,color .1s}
-.suggestions .chip:before{content:"• ";color:var(--hot);font-weight:900}
+.suggestions{display:none;flex-direction:column;gap:7px;margin:10px 0 24px;padding:9px;background:var(--paper);border:3px solid var(--line);box-shadow:5px 5px 0 var(--pink)}
+.suggestions.show{display:flex}
+.suggestions:before{content:"SUGGESTED QUESTIONS";color:var(--hot);font-family:var(--ui);font-size:10px;font-weight:900;letter-spacing:.7px}
+.suggestions .chip{width:100%;padding:9px 11px;background:var(--paper-2);border:2px solid var(--line);border-radius:0;box-shadow:2px 2px 0 var(--light);color:var(--ink);font-family:var(--ui);font-size:13px;font-weight:700;line-height:1.4;text-align:left;cursor:pointer;transition:transform .1s,box-shadow .1s,color .1s}
+.suggestions .chip:before{content:"→ ";color:var(--hot);font-weight:900}
 .suggestions .chip:hover{color:var(--hot);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--hot)}
 .suggestions .chip:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--hot)}
 .category{margin:0 0 30px;padding:13px;background:rgba(255,250,253,.78);border:3px solid var(--line);box-shadow:7px 7px 0 rgba(185,47,114,.62)}
+.category.hidden{display:none}
 .category-header{display:flex;align-items:center;gap:12px;margin:-13px -13px 13px;padding:12px 14px;background:linear-gradient(90deg,var(--hot),#ff77ad);border-bottom:3px solid var(--line);color:#fff}
 .category-header .icon{display:grid;place-items:center;width:35px;height:35px;background:var(--cream);border:2px solid var(--line);font-size:20px;line-height:1;box-shadow:3px 3px 0 #b82c6c}
 .category-header h2{flex:1;font-family:var(--pixel);font-size:15px;line-height:1.4;color:#fff;text-shadow:2px 2px 0 #a72d65}
@@ -101,7 +104,7 @@ html[lang="zh-CN"] .footer .zh{display:block}html[lang="zh-CN"] .footer .en{disp
   .container{padding:24px 12px 45px}.container:before{font-size:10px;margin-bottom:16px}
   .category{padding:9px;margin-bottom:24px;box-shadow:5px 5px 0 rgba(185,47,114,.62)}.category-header{margin:-9px -9px 10px;padding:10px}.category-header h2{font-size:12px}.category-header .icon{width:31px;height:31px;font-size:17px}.category-header .count{min-width:30px;font-size:10px}
   .item-header{gap:8px;padding:11px 9px}.item-header .q-num{min-width:38px;font-size:13px}.item-header .q-text{font-size:13px}.item-header .rarity-tag{display:none}.item-header:after{flex-basis:22px;height:22px;font-size:9px}
-  .item-body{padding:13px 12px 15px}.item-body p,.item-body ul{font-size:12.5px}.suggestions{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:7px}.suggestions .chip{flex:none;max-width:245px}
+  .item-body{padding:13px 12px 15px}.item-body p,.item-body ul{font-size:12.5px}.suggestions{padding:8px}.suggestions .chip{font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -123,7 +126,7 @@ html[lang="zh-CN"] .footer .zh{display:block}html[lang="zh-CN"] .footer .en{disp
 <div class="container">
   <div class="search-wrap">
     <span class="icon">🔍</span>
-    <input type="text" id="search" placeholder="Search questions..." oninput="filterFAQ(this.value)">
+    <input type="text" id="search" placeholder="Search questions and answers..." oninput="filterFAQ(this.value)">
   </div>
   <div class="suggestions" id="suggestions"></div>
   <div id="faq-root"></div>
@@ -190,27 +193,18 @@ function renderFAQ(data) {
   sug.innerHTML = '';
 
   let html = '';
-  let allQs = [];
   data.forEach(cat => {
-    html += '<div class="category"><div class="category-header"><span class="icon">' + esc(cat.icon) + '</span><h2>' + esc(cat.name) + '</h2><span class="count">' + cat.items.length + '</span></div>';
+    html += '<div class="category" data-category="' + esc(cat.name) + '"><div class="category-header"><span class="icon">' + esc(cat.icon) + '</span><h2>' + esc(cat.name) + '</h2><span class="count">' + cat.items.length + '</span></div>';
     cat.items.forEach(item => {
       let sid = item.id.slice(1);
       let rc = item.rarity === 'ssr' ? 'ssr' : '';
       let qe = esc(item.q);
-      html += '<div class="item" data-q="' + qe + '"><div class="item-header" onclick="toggleBody(this)"><span class="q-num">' + sid + '</span><span class="q-text">' + qe + '</span><span class="rarity-tag ' + rc + '">' + item.rarity.toUpperCase() + '</span></div><div class="item-body">' + fmtAnswer(item.a) + '</div></div>';
-      allQs.push(item.q);
+      html += '<div class="item" id="faq-' + item.id + '" data-id="' + item.id + '" data-q="' + qe + '" data-search="' + esc((item.q + ' ' + item.a + ' ' + cat.name).toLowerCase()) + '"><div class="item-header" onclick="toggleBody(this)"><span class="q-num">' + sid + '</span><span class="q-text">' + qe + '</span><span class="rarity-tag ' + rc + '">' + item.rarity.toUpperCase() + '</span></div><div class="item-body">' + fmtAnswer(item.a) + '</div></div>';
     });
     html += '</div>';
   });
   root.innerHTML = html;
-
-  // suggestions
-  let seen = new Set(), chips = [];
-  allQs.forEach(q => {
-    let short = q.slice(0, 24);
-    if (!seen.has(short)) { seen.add(short); chips.push(q); }
-  });
-  sug.innerHTML = chips.slice(0, 8).map(q => '<span class="chip" onclick="searchChip(this)">' + esc(q.slice(0, 24)) + (q.length > 24 ? '…' : '') + '</span>').join('');
+  sug.classList.remove('show');
 }
 
 function toggleBody(h) {
@@ -224,7 +218,7 @@ function switchLang(lang) {
   document.getElementById('header-sub').textContent = lang === 'zh' ? '✦ KOC 常见问题 ✦' : '✦ KOC Frequently Asked Questions ✦';
   document.querySelector('.footer .zh').style.display = lang === 'zh' ? 'block' : 'none';
   document.querySelector('.footer .en').style.display = lang === 'en' ? 'block' : 'none';
-  document.getElementById('search').placeholder = lang === 'zh' ? '搜索问题...' : 'Search questions...';
+  document.getElementById('search').placeholder = lang === 'zh' ? '搜索问题和答案...' : 'Search questions and answers...';
   let data = lang === 'zh' ? ZH_DATA : EN_DATA;
   renderFAQ(data);
   let val = document.getElementById('search').value;
@@ -232,19 +226,31 @@ function switchLang(lang) {
 }
 
 function filterFAQ(q) {
-  let items = document.querySelectorAll('.item');
+  const query = normalizeSearch(q);
+  const terms = query.split(/\s+/).filter(Boolean);
+  let categories = document.querySelectorAll('.category');
   let count = 0;
-  items.forEach(el => {
-    let text = el.dataset.q || '';
-    if (!q || text.toLowerCase().includes(q.toLowerCase())) {
-      el.classList.remove('hidden');
-      count++;
-    } else {
-      el.classList.add('hidden');
-    }
+  let matches = [];
+  categories.forEach(category => {
+    let categoryMatches = 0;
+    category.querySelectorAll('.item').forEach(el => {
+      const text = el.dataset.search || '';
+      const matched = !query || terms.every(term => text.includes(term));
+      el.classList.toggle('hidden', !matched);
+      if (matched) {
+        categoryMatches++;
+        count++;
+        if (query) {
+          const question = (el.dataset.q || '').toLowerCase();
+          matches.push({ id: el.dataset.id, q: el.dataset.q || '', score: terms.reduce((score, term) => score + (question.includes(term) ? 2 : 1), 0) });
+        }
+      }
+    });
+    category.classList.toggle('hidden', categoryMatches === 0);
   });
+  renderSuggestions(query, matches);
   let empty = document.getElementById('empty-state');
-  if (count === 0 && q) {
+  if (count === 0 && query) {
     if (!empty) {
       let e = document.createElement('div');
       e.id = 'empty-state';
@@ -257,9 +263,31 @@ function filterFAQ(q) {
   }
 }
 
-function searchChip(el) {
-  document.getElementById('search').value = el.textContent;
-  filterFAQ(el.textContent);
+function normalizeSearch(value) {
+  return String(value || '').toLowerCase().trim().replace(/[^\p{L}\p{N}#]+/gu, ' ');
+}
+
+function renderSuggestions(query, matches) {
+  const box = document.getElementById('suggestions');
+  if (!query || matches.length === 0) {
+    box.innerHTML = '';
+    box.classList.remove('show');
+    return;
+  }
+  matches.sort((a, b) => b.score - a.score);
+  box.innerHTML = matches.slice(0, 6).map(item => '<button type="button" class="chip" data-id="' + item.id + '" onclick="selectSuggestion(this)">' + esc(item.q) + '</button>').join('');
+  box.classList.add('show');
+}
+
+function selectSuggestion(button) {
+  const item = document.getElementById('faq-' + button.dataset.id);
+  if (!item) return;
+  document.querySelectorAll('.category').forEach(category => category.classList.toggle('hidden', !category.contains(item)));
+  document.querySelectorAll('.item').forEach(candidate => candidate.classList.toggle('hidden', candidate !== item));
+  document.querySelectorAll('.item-body.open').forEach(body => body.classList.remove('open'));
+  item.querySelector('.item-body').classList.add('open');
+  document.getElementById('suggestions').classList.remove('show');
+  item.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
 renderFAQ(EN_DATA);
