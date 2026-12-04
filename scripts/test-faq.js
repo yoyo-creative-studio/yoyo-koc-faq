@@ -34,6 +34,8 @@ assert(portalUi.includes("normalizeFAQSearch([item.q].concat(item.searchAliases 
 assert(portalUi.includes("classList.toggle('open', opening)"));
 assert(portalTheme.includes('data-portal-theme="light"'));
 assert(portalTheme.includes('html:not([data-portal-theme="light"])'));
+assert(page.includes('.item-body p:has(strong){color:#e1e7f0!important'));
+assert(portalTheme.includes('.item-body p:has(strong)'));
 
 for (const item of items.filter((entry) => entry.temporary)) {
   assert(Number.isFinite(Date.parse(item.activeUntil)));
