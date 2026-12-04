@@ -1,0 +1,45 @@
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .search-meta {
+  color:#aeb8ca!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .search-clear {
+  color:#aeb8ca!important;background:#1b2130!important;border-color:#3d4861!important;box-shadow:none!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .search-clear:hover {
+  color:#fff!important;background:#5865f2!important;border-color:#5865f2!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .category-nav {
+  scrollbar-color:#46516a transparent!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .category-nav button {
+  color:#aeb8ca!important;background:#121722!important;border-color:#30394d!important;box-shadow:none!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .category-nav button:hover,
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .category-nav button:focus-visible {
+  color:#fff!important;background:#1b2130!important;border-color:#747fff!important;outline:none!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .item-header::after {
+  color:#aeb8ca!important;background:transparent!important;border-color:#46516a!important;box-shadow:none!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .item.open .item-header::after {
+  color:#fff!important;background:#5865f2!important;border-color:#5865f2!important;
+}
+html:not([data-portal-theme="light"]) body #step-dashboard #creator-tab-faq .item-header mark {
+  color:#fff3a5!important;background:#504b20!important;box-shadow:none!important;
+}
+html[data-portal-theme="light"] body #step-dashboard #creator-tab-faq .search-meta {
+  color:#687184!important;
+}
+html[data-portal-theme="light"] body #step-dashboard #creator-tab-faq .category-nav button {
+  color:#596377!important;background:#fff!important;border-color:#d8dde8!important;box-shadow:none!important;
+}
+html[data-portal-theme="light"] body #step-dashboard #creator-tab-faq .category-nav button:hover,
+html[data-portal-theme="light"] body #step-dashboard #creator-tab-faq .category-nav button:focus-visible {
+  color:#4d57d5!important;background:#eef0ff!important;border-color:#aeb4ef!important;outline:none!important;
+}
+html[data-portal-theme="light"] body #step-dashboard #creator-tab-faq .search-clear {
+  color:#687184!important;background:#fff!important;border-color:#d8dde8!important;box-shadow:none!important;
+}
+@media (max-width:680px) {
+  #step-dashboard #creator-tab-faq .category-nav button{font-size:12px!important;padding:8px 10px!important}
+  #step-dashboard #creator-tab-faq .search-meta{font-size:12px!important}
+}

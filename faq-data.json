@@ -1,0 +1,1060 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12",
+  "defaultLanguage": "en",
+  "categories": [
+    {
+      "id": "join-account",
+      "icon": "🌟",
+      "labels": {
+        "zh": "一、加入与账号",
+        "en": "1. Join & Account"
+      },
+      "items": [
+        {
+          "id": "Q1",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "Yoyo Creative Studio 是什么？",
+            "a": "Yoyo Creative Studio 是欧美休闲游戏 My Leisure Time 的官方 KOC 创作者社群。创作者通过发布与游戏相关的原创图文或视频，参与积分、奖励和创作者活动。"
+          },
+          "en": {
+            "q": "What is Yoyo Creative Studio?",
+            "a": "Yoyo Creative Studio is the official KOC creator community for My Leisure Time. Creators publish original game-related images or videos and participate in the points, rewards, and creator activity programs."
+          }
+        },
+        {
+          "id": "Q2",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "谁能参加？",
+            "a": "当前可以提交申请。管理员主要查看申请前 **30 天**在 Facebook 或其他社交平台的社区活跃度，例如帖子和评论；Facebook 不是强制平台。是否录取以管理员审核结果为准，项目目前主要面向欧美地区用户。"
+          },
+          "en": {
+            "q": "Who can participate?",
+            "a": "Applications are currently accepted. Administrators mainly review your community activity during the **previous 30 days**, such as posts and comments on Facebook or other social platforms; Facebook is not mandatory. Admission depends on administrator review, and the program currently focuses primarily on creators in North America and Europe."
+          }
+        },
+        {
+          "id": "Q3",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "怎么加入？",
+            "a": "在 Creator Portal 点击 `I'm a New Creator` 提交申请，并填写 Discord Username、Game UID、**19 位 System ID**、服务器和必要的创作者资料。管理员批准后才能登录；审核结果可能通过游戏邮件、Facebook Messenger 或 Discord 通知。\n\nGame UID 是字母组成的游戏角色 ID；System ID 是以 6 开头的 19 位数字账号 ID。登录时输入这两个 ID，再使用 Seraphina’s Bot 发送到已绑定 Discord 账号的六位验证码。实体周边所需的完整收件资料见 Q53。"
+          },
+          "en": {
+            "q": "How do I join?",
+            "a": "Select `I'm a New Creator` in the Creator Portal and provide your Discord username, Game UID, **19-digit System ID**, server, and required creator information. You can log in only after administrator approval; the result may arrive through in-game mail, Facebook Messenger, or Discord.\n\nYour Game UID is the letter-based in-game character ID. Your System ID is the 19-digit account ID beginning with 6. Enter both IDs, then use the six-digit code sent to your linked Discord account by Seraphina's Bot. See Q53 for the complete shipping information required for physical merchandise."
+          }
+        },
+        {
+          "id": "Q5",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "收到 Discord 邀请就算正式加入了吗？",
+            "a": "不算。加入 Discord 或进入服务器并不等于已经成为正式创作者。你仍需通过官方入口提交申请、完成 Creator Portal 资料，并通过管理员审核。只有资料进入 KOC 创作者库后，才算正式加入。"
+          },
+          "en": {
+            "q": "Does joining the Discord mean I have officially joined?",
+            "a": "No. Joining Discord or gaining access to the server does not by itself make you an official creator. You must submit an application through the official entry point, complete your Creator Portal information, and pass administrator review. You officially join only after your information is added to the KOC creator database."
+          }
+        },
+        {
+          "id": "Q4",
+          "aliasIds": [
+            "Q52"
+          ],
+          "searchAliases": {
+            "zh": [
+              "长期没发作品会被移除吗？还能恢复吗？"
+            ],
+            "en": [
+              "Will I be removed for long inactivity? Can I recover?"
+            ]
+          },
+          "zh": {
+            "q": "有最低产出要求吗？没达到会被踢吗？",
+            "a": "没有每月最低积分硬门槛。但如果连续 **2 个月**没有提交任何作品，可能会被移除 KOC 创作者资格。之后如想恢复，可以联系管理员重新申请。"
+          },
+          "en": {
+            "q": "Is there a minimum output requirement? Will I be removed if inactive?",
+            "a": "There is no fixed minimum monthly point requirement. However, if you submit no work for **2 consecutive months**, your KOC creator status may be removed. You can contact an administrator to reapply later."
+          }
+        },
+        {
+          "id": "Q54",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "游戏奖励发到哪个服务器？有什么区别？",
+            "a": "**Beacon Server** 是用于预览未发布内容的测试服务器，测试进度不会同步或转移到正式服。\n\n**Official Server** 是常规玩家使用的主服务器，游戏数据会长期保存。请选择实际游玩的服务器，以免游戏内奖励发到错误位置。"
+          },
+          "en": {
+            "q": "Which server are rewards sent to? What's the difference?",
+            "a": "**Beacon Server** is a test server for previewing unreleased content. Test progress does not sync or transfer to the Official Server.\n\n**Official Server** is the main server for regular players, where game data is saved permanently. Select the server you actually use so in-game rewards are not sent to the wrong place."
+          }
+        },
+        {
+          "id": "Q63",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "国际服（非北美服）能参加吗？",
+            "a": "✅ 可以。无论使用哪个服务器，只要提交申请并通过审核，就可以参加。"
+          },
+          "en": {
+            "q": "Can I participate if I play on the international server?",
+            "a": "✅ Yes. You may participate on any server as long as you submit an application and are approved."
+          }
+        },
+        {
+          "id": "Q65",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "修改 Discord 昵称或更换 Discord 账号后怎么办？",
+            "a": "如果只是修改同一个 Discord 账号的 Username 或 Display Name，请立即通知管理员，以免公开名称与记录不一致；系统仍可通过 Discord User ID 识别原账号。\n\n如果更换了全新的 Discord 账号，请说明这是账号迁移，并私信 Seraphina’s Bot 或 Seraphina 申请重新关联 Creator Portal。不要在聊天中发送 System ID 或验证码。确认迁移完成后，再让旧账号退出服务器。"
+          },
+          "en": {
+            "q": "What should I do after changing my Discord name or account?",
+            "a": "If only the Username or Display Name changed on the same Discord account, notify an administrator so the public name stays consistent with your records; the account can still be identified by Discord User ID.\n\nFor a completely new Discord account, state that this is an account migration and DM Seraphina's Bot or Seraphina to request Creator Portal relinking. Do not send a System ID or verification code in chat. Leave the server with the old account only after migration is complete."
+          }
+        },
+        {
+          "id": "Q73",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "Creator Portal 现在怎么登录？收不到 Discord 验证码怎么办？",
+            "a": "输入 Game UID 和 **19 位 System ID** 后，Seraphina’s Bot 会向已绑定的 Discord 账号发送六位验证码。验证码只能使用一次，10 分钟后过期；15 分钟内请求超过 3 次会触发临时限制。\n\n登录前请确认：\n- 仍在官方 Creator Discord 服务器中\n- 已允许服务器成员向你发送私信\n- 没有屏蔽 Seraphina’s Bot\n- 输入了正确的 Game UID 和 System ID\n\n如果仍收不到验证码，请先私信 Seraphina’s Bot；仍无法解决时，只在 `📪｜town-service-station` 提供 Discord username。**不要公开 System ID 或验证码。**"
+          },
+          "en": {
+            "q": "How do I log in to the Creator Portal, and what if I do not receive the Discord code?",
+            "a": "Enter your Game UID and **19-digit System ID**. Seraphina's Bot will send a six-digit code to the linked Discord account. The code is single-use and expires after 10 minutes. More than three code requests within 15 minutes triggers a temporary limit.\n\nBefore logging in, confirm that you:\n- Are still in the official Creator Discord server\n- Allow direct messages from server members\n- Have not blocked Seraphina's Bot\n- Entered the correct Game UID and System ID\n\nIf the code still does not arrive, DM Seraphina's Bot first. If it remains unresolved, post only your Discord username in `📪｜town-service-station`. **Never post your System ID or verification code publicly.**"
+          }
+        },
+        {
+          "id": "Q75",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "为什么我没有进入当月新人名单？",
+            "a": "新人名单按申请的**实际批准时间**确定。如果管理员在当月新人批次截止后才批准申请，你会进入下一个月的新人名单。通过邀请链接申请也不保证进入提交申请当月的新人批次，最终以批准时间和官方名单为准。"
+          },
+          "en": {
+            "q": "Why am I not included in this month's newcomer list?",
+            "a": "Newcomer lists are based on the time your application is **actually approved**. If approval happens after the monthly newcomer-batch cutoff, you will be included in the next month's newcomer list. Applying through an invitation link does not guarantee inclusion in the month when you applied; the approval time and official list are authoritative."
+          }
+        }
+      ]
+    },
+    {
+      "id": "content-rules",
+      "icon": "🎨",
+      "labels": {
+        "zh": "二、内容规则",
+        "en": "2. Content Rules"
+      },
+      "items": [
+        {
+          "id": "Q6",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "要做什么类型的内容？",
+            "a": "支持的平台包括 Instagram、Facebook、TikTok、YouTube、Pinterest、X 和 Reddit。\n\n可以创作与 My Leisure Time 相关的图文或视频内容，例如家园搭建、穿搭、同人创作、攻略技巧、Cosplay 和资讯整理。账号及作品需可公开访问。"
+          },
+          "en": {
+            "q": "What type of content should I create?",
+            "a": "Supported platforms include Instagram, Facebook, TikTok, YouTube, Pinterest, X, and Reddit.\n\nYou may create image or video content related to My Leisure Time, such as home builds, outfit styling, fan art, guides and tips, cosplay, and news roundups. Your account and posts must be publicly accessible."
+          }
+        },
+        {
+          "id": "Q9",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [
+              "Canva 导出图片不清晰怎么办？",
+              "怎么录游戏视频和截图？"
+            ],
+            "en": [
+              "Canva exports are blurry. What should I do?",
+              "How do I record game video and take screenshots?"
+            ]
+          },
+          "zh": {
+            "q": "内容有什么要求？必须用英文吗？能用AI吗？",
+            "a": "✅ 原创（不能搬运/抄袭）\n✅ 清晰展示 MLT 游戏画面\n✅ 推荐加官方 hashtag **#myleisuretime**\n✅ 文字建议用英文\n⚠️ AI 辅助工具可以用，但不要过度依赖，确保体现你的原创性。"
+          },
+          "en": {
+            "q": "What are the content requirements? Does it need to be in English? Can I use AI?",
+            "a": "✅ Original content only (no copying or plagiarism)\n✅ Clearly show My Leisure Time gameplay\n✅ Recommended: use the official hashtag **#myleisuretime**\n✅ English text is recommended\n⚠️ AI-assisted tools are allowed, but do not rely on them entirely. Make sure the content reflects your own creativity."
+          }
+        },
+        {
+          "id": "Q46",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "Hashtag 是强制要求的吗？",
+            "a": "Hashtag 不是强制要求，但建议在适合使用 hashtag 的平台添加 **#myleisuretime**，帮助内容被发现。Reddit 等不适合使用 hashtag 的平台无需添加。"
+          },
+          "en": {
+            "q": "Is the hashtag mandatory?",
+            "a": "Hashtags are not mandatory, but adding **#myleisuretime** is recommended on platforms where hashtags are appropriate to help people discover your content. Platforms such as Reddit that do not normally use hashtags do not require one."
+          }
+        },
+        {
+          "id": "Q7",
+          "aliasIds": [
+            "Q48"
+          ],
+          "searchAliases": {
+            "zh": [
+              "同一个作品可以发多个平台吗？怎么算？"
+            ],
+            "en": [
+              "Same work on multiple platforms — how does scoring work?"
+            ]
+          },
+          "zh": {
+            "q": "一个作品可以发多个平台吗？",
+            "a": "可以。相同作品发布到不同平台时，每个平台的作品会独立审核和计分。同一平台重复发布同一内容时，只统计符合规则的有效作品，避免重复提交同一链接。"
+          },
+          "en": {
+            "q": "Can I post the same work on multiple platforms?",
+            "a": "Yes. When the same work is posted on different platforms, each platform submission is reviewed and scored independently. On the same platform, submit only valid work and do not submit the same link more than once."
+          }
+        },
+        {
+          "id": "Q10",
+          "aliasIds": [
+            "Q47"
+          ],
+          "searchAliases": {
+            "zh": [
+              "视频内容只能发在 TikTok 吗？Instagram Reels 算吗？"
+            ],
+            "en": [
+              "Can videos only be posted on TikTok? Do Instagram Reels count?"
+            ]
+          },
+          "zh": {
+            "q": "视频只能发 TikTok 和 YouTube 吗？Instagram Reels 算吗？",
+            "a": "所有支持平台的视频内容都可以提交。计分指标按平台决定：\n\n- TikTok / YouTube：按单条作品播放量计算\n- Facebook / Instagram / Pinterest / X / Reddit：按单条作品互动量计算\n\nInstagram Reels 和 Facebook Reels 均按对应平台的互动量计算。"
+          },
+          "en": {
+            "q": "Can videos only be posted on TikTok and YouTube? Do Instagram Reels count?",
+            "a": "Video content from all supported platforms can be submitted. The scoring metric depends on the platform:\n\n- TikTok / YouTube: views per individual post\n- Facebook / Instagram / Pinterest / X / Reddit: engagements per individual post\n\nInstagram Reels and Facebook Reels are scored by engagement under their respective platforms."
+          }
+        },
+        {
+          "id": "Q15",
+          "aliasIds": [
+            "Q32"
+          ],
+          "searchAliases": {
+            "zh": [
+              "帖子必须发在个人主页吗？"
+            ],
+            "en": [
+              "Do I need to post on my personal page?"
+            ]
+          },
+          "zh": {
+            "q": "作品必须发在个人主页吗？Facebook 群组可以吗？",
+            "a": "不要求只发在个人主页。Facebook 个人主页或公开群组中的 My Leisure Time 相关作品都可以提交，只要帖子和链接可公开访问。"
+          },
+          "en": {
+            "q": "Must I post on my personal page? Do Facebook group posts count?",
+            "a": "You do not have to post only on a personal page. My Leisure Time content on a Facebook profile or in a public Facebook group may be submitted as long as the post and link are publicly accessible."
+          }
+        },
+        {
+          "id": "Q34",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "同一个内容重复发布怎么算？",
+            "a": "相同作品发布到不同平台时，每个平台独立审核和计分。同一平台请不要重复提交同一链接；重复链接不会重复计分。"
+          },
+          "en": {
+            "q": "How are duplicate posts counted?",
+            "a": "When the same work is posted on different platforms, each platform is reviewed and scored independently. Do not submit the same link more than once on the same platform; duplicate links are not scored again."
+          }
+        },
+        {
+          "id": "Q35",
+          "aliasIds": [
+            "Q36"
+          ],
+          "searchAliases": {
+            "zh": [
+              "在 Reddit 发什么内容？"
+            ],
+            "en": [
+              "What should I post on Reddit?"
+            ]
+          },
+          "zh": {
+            "q": "Reddit 作品可以参加吗？应该发布什么？",
+            "a": "可以。请在公开社区发布与 My Leisure Time 相关的原创内容，例如设计展示、游戏体验、攻略或讨论。Reddit 按单条作品的 upvotes + comments 计算互动量：40 engagements = 1 Point，80 engagements = 2 Points。"
+          },
+          "en": {
+            "q": "Can Reddit posts participate, and what should I publish?",
+            "a": "Yes. Publish original My Leisure Time content in a public community, such as design showcases, gameplay experiences, guides, or discussions. Reddit engagement is calculated as upvotes + comments on each post: 40 engagements = 1 Point and 80 engagements = 2 Points."
+          }
+        },
+        {
+          "id": "Q68",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "协作帖怎样才可以获得积分？",
+            "a": "必须使用社交平台提供的正式 Collaborator / Collab 功能，让参与者以协作者身份出现在帖子中。只在图片里写名字、添加普通标签或 @ 对方，不算符合条件的协作帖。\n\n只有真正参与创作的成员才能提交。每位创作者每月最多提交 **2 条协作帖**用于积分审核。"
+          },
+          "en": {
+            "q": "How can a collaboration post qualify for points?",
+            "a": "Use the social platform's official Collaborator or Collab feature so the participants appear as collaborators on the post. Writing a name in the image, adding a normal tag, or only mentioning another account does not qualify.\n\nOnly creators who genuinely participated in the collaboration may submit it. Each creator may submit a maximum of **2 collaboration posts per month** for point review."
+          }
+        },
+        {
+          "id": "Q69",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "可以买互动、修改数据或提交虚假数据吗？",
+            "a": "不可以。购买、伪造或操纵点赞、评论、分享、播放量及投稿数据均被严格禁止。\n\n可疑情况应报告给 Creator Program 团队。累计 **2 次确认违规**将被移出 Creator Program。"
+          },
+          "en": {
+            "q": "Can I buy engagement, manipulate metrics, or submit false data?",
+            "a": "No. Buying, fabricating, or manipulating likes, comments, shares, views, or submission data is strictly prohibited.\n\nReport suspicious activity to the Creator Program team. **Two verified violations** will result in removal from the Creator Program."
+          }
+        },
+        {
+          "id": "Q72",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "我的社交账号必须只发布 MLT 内容吗？",
+            "a": "不需要。你的社交账号可以继续发布其他游戏、作品或 fandom 内容。只有提交到 Creator Program 的作品必须与 My Leisure Time 相关，并符合项目的内容和公开访问规则。"
+          },
+          "en": {
+            "q": "Do my social media accounts need to post only MLT content?",
+            "a": "No. Your social accounts may continue posting other games, artwork, or fandom content. Only works submitted to the Creator Program must be related to My Leisure Time and follow the program content and public-access rules."
+          }
+        },
+        {
+          "id": "Q74",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "创作者可以自己举办抽奖或社区比赛吗？",
+            "a": "可以在 Facebook 群组举办社区活动，但必须明确说明这是玩家或社区自发活动，**不是 My Leisure Time 官方活动**。安排活动时间时应尽量避免与官方 MLT 比赛重叠。"
+          },
+          "en": {
+            "q": "May creators organize their own giveaways or community contests?",
+            "a": "Yes. You may organize a community event in the Facebook group, but clearly state that it is a player- or community-run event and **not an official My Leisure Time event**. Schedule it thoughtfully so it does not overlap with official MLT contests."
+          }
+        }
+      ]
+    },
+    {
+      "id": "submission-review",
+      "icon": "📄",
+      "labels": {
+        "zh": "三、投稿与审核",
+        "en": "3. Submission & Review"
+      },
+      "items": [
+        {
+          "id": "Q11",
+          "aliasIds": [
+            "Q59"
+          ],
+          "searchAliases": {
+            "zh": [
+              "怎么提交作品链接？"
+            ],
+            "en": [
+              "How do I submit a post link?"
+            ]
+          },
+          "zh": {
+            "q": "内容发布后要做什么？",
+            "a": "内容发布后，请先等待管理员在 Discord 发布当月投稿开放通知。**只有收到可以提交的通知后，才能登录 Yoyo KOC 创作者端提交作品链接。**\n\n投稿开放后，请在当月投稿页面提交，检查链接可以正常打开，并选择正确的平台。提交完成后，可以在创作者端查看投稿及审核状态。"
+          },
+          "en": {
+            "q": "What should I do after publishing content?",
+            "a": "After publishing, wait for an administrator to announce in Discord that submissions for the month are open. **You may log in to the Yoyo KOC Creator Portal and submit your post links only after this announcement.**\n\nOnce submissions are open, submit on the current month’s submission page, make sure each link opens correctly, and select the correct platform. After submitting, you can check the submission and review status in the Creator Portal."
+          }
+        },
+        {
+          "id": "Q17",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "只提交挑战作品，还是所有作品都提交？",
+            "a": "当月发布且符合规则的 My Leisure Time 相关作品都可以提交，不限于挑战作品。请在创作者端选择正确月份和平台，并确保链接可以公开访问。"
+          },
+          "en": {
+            "q": "Should I submit only challenge posts or all posts?",
+            "a": "You may submit all eligible My Leisure Time content published during the current month, not only challenge posts. Select the correct month and platform in the Creator Portal and make sure every link is publicly accessible."
+          }
+        },
+        {
+          "id": "Q16",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "链接应该发给助理还是提交到系统？",
+            "a": "请直接提交到 Yoyo KOC 创作者端，不需要再私信发送给管理员或助理。\n\n如果提交出现技术问题，请前往 `📪｜town-service-station` 反馈。"
+          },
+          "en": {
+            "q": "Should I send links to an assistant or submit them through the system?",
+            "a": "Submit directly through the Yoyo KOC Creator Portal. You do not need to send the links separately to an administrator or assistant.\n\nIf you encounter a technical issue while submitting, report it in `📪｜town-service-station`."
+          }
+        },
+        {
+          "id": "Q19",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "Discord 和社交平台用户名不同，怎么确认作品是我的？",
+            "a": "登录 Yoyo KOC 创作者端后提交作品链接，投稿会关联到你的创作者账户。请填写并保持正确的 Discord 显示名称（Display Name），并确保提交的是本人发布且可公开访问的作品。"
+          },
+          "en": {
+            "q": "My Discord and social platform usernames differ. How is my work identified?",
+            "a": "When you submit a post after logging in to the Yoyo KOC Creator Portal, it is linked to your creator account. Enter and maintain the correct Discord Display Name, and submit only your own publicly accessible posts."
+          }
+        },
+        {
+          "id": "Q12",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "审核需要多久？",
+            "a": "作品审核和月度结算时间以 `📢｜yoyo-bulletin-board` 频道当月通知为准。\n\n提交后可以在创作者端查看状态；如超过公告时间仍未更新，请前往 `📪｜town-service-station` 咨询。"
+          },
+          "en": {
+            "q": "How long does review take?",
+            "a": "The review and monthly settlement schedule follows the current month's announcement in `📢｜yoyo-bulletin-board`.\n\nYou can check the status in the Creator Portal after submitting. If it is still not updated after the announced time, ask in `📪｜town-service-station`."
+          }
+        },
+        {
+          "id": "Q13",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "审核不通过的常见原因？",
+            "a": "常见原因包括：\n- 链接打不开、帖子被删除或账号设置为私密\n- 提交后删除、编辑作品，或更改可见范围\n- 链接不再指向原始作品\n- 内容与 My Leisure Time 无关\n- 同一链接重复提交\n- 提交月份或平台选择错误\n- 内容不符合原创及社区要求\n\n作品提交后到审核完成前，请保持帖子公开、可访问且内容不变。如需补充或更正，请按照当月公告或后台提示操作。"
+          },
+          "en": {
+            "q": "What are common reasons for rejection?",
+            "a": "Common reasons include:\n- The link does not open, the post was deleted, or the account is private\n- The post was deleted or edited after submission, or its visibility changed\n- The link no longer leads to the original post\n- The content is unrelated to My Leisure Time\n- The same link was submitted more than once\n- The wrong month or platform was selected\n- The content does not meet originality or community requirements\n\nKeep every submitted post public, accessible, and unchanged until review is complete. To add information or make a correction, follow the current month's announcement or the instructions shown in the Portal."
+          }
+        },
+        {
+          "id": "Q14",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "我编辑或修改了已发布的内容，需要重新提交吗？",
+            "a": "审核完成前，请不要删除或编辑已提交作品，也不要更改可见范围、转为私密，或让提交链接改为指向其他内容。原链接必须持续指向原始作品。\n\n如确实需要更正，请先查看 Creator Portal 的审核状态，并按照当月公告或后台提示操作，不要重复提交同一链接。如遇技术问题，请前往 `📪｜town-service-station` 反馈。"
+          },
+          "en": {
+            "q": "I edited a published post. Do I need to submit it again?",
+            "a": "Until review is complete, do not delete or edit a submitted post, change its visibility, move it to private, or make the submitted link point to different content. The original link must continue to lead to the original post.\n\nIf a correction is necessary, first check the review status in the Creator Portal and follow the current month's announcement or Portal instructions. Do not submit the same link again. For technical issues, post in `📪｜town-service-station`."
+          }
+        },
+        {
+          "id": "Q33",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "分享链接打不开怎么办？",
+            "a": "请检查帖子是否已删除、账号是否设为私密，以及分享链接是否允许公开访问。必要时重新生成可公开访问的链接。\n\n作品提交后到审核完成前，必须保持公开、可访问且链接持续指向原始作品；不要删除、编辑或更改可见范围。如果作品已经提交，请按照 Creator Portal 提示或当月公告进行更正，不要重复提交同一链接。如遇技术问题，请前往 `📪｜town-service-station` 反馈。"
+          },
+          "en": {
+            "q": "What if the share link does not open?",
+            "a": "Check whether the post was deleted, the account is private, or the share link is not publicly accessible. Generate a new public link if necessary.\n\nAfter submission and until review is complete, keep the post public and accessible, and make sure the link continues to lead to the original post. Do not delete or edit the post or change its visibility. If the work has already been submitted, follow the Creator Portal instructions or the current month's announcement to correct it, and do not submit the same link again. For technical issues, post in `📪｜town-service-station`."
+          }
+        },
+        {
+          "id": "Q41",
+          "aliasIds": [
+            "Q58"
+          ],
+          "searchAliases": {
+            "zh": [
+              "加入前或以前发布的作品算吗？"
+            ],
+            "en": [
+              "Do posts published before joining or in an earlier month count?"
+            ]
+          },
+          "zh": {
+            "q": "以前发布的作品算吗？",
+            "a": "只要作品发布在当前结算自然月内，并在投稿开放后成功提交，就可以计入当月结算；即使发布作品时你还没有正式加入 Creator Program，也可以提交。\n\n更早自然月发布的作品不计入当前月份，除非官方公告明确开放补交。"
+          },
+          "en": {
+            "q": "Do previously published posts count?",
+            "a": "A post can count as long as it was published during the current settlement calendar month and successfully submitted after submissions open. You may submit it even if it was published before you officially joined the Creator Program.\n\nPosts from an earlier calendar month do not count toward the current month unless an official announcement explicitly opens a supplemental submission."
+          }
+        },
+        {
+          "id": "Q64",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "漏交了一个作品链接，需要把所有作品重新提交吗？",
+            "a": "不需要。补交时只提交遗漏的作品链接，不要重复提交已经保存的链接。管理员会在后台合并记录。\n\n补交后请打开 `My Submissions`，确认所有链接和作品数量都已正确保存。"
+          },
+          "en": {
+            "q": "I forgot one submission link. Should I submit all of my work again?",
+            "a": "No. During a supplemental submission, submit only the missing work and do not resubmit links that are already saved. Administrators will merge the records in the backend.\n\nAfterward, open `My Submissions` and confirm that every link and the total submission count were saved correctly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "points-bonuses",
+      "icon": "💎",
+      "labels": {
+        "zh": "四、积分与额外奖励",
+        "en": "4. Points & Bonuses"
+      },
+      "items": [
+        {
+          "id": "Q20",
+          "aliasIds": [
+            "Q50"
+          ],
+          "searchAliases": {
+            "zh": [
+              "TikTok 和 Instagram 的积分计算方式一样吗？"
+            ],
+            "en": [
+              "Are TikTok and Instagram scored the same way?"
+            ]
+          },
+          "zh": {
+            "q": "积分（Points）怎么算？",
+            "a": "**TikTok / YouTube：按单条作品播放量**\n- 200 views = 1 Point\n- 400 views = 2 Points\n\n**Facebook / Instagram / Pinterest / X / Reddit：按单条作品互动量**\n- 40 engagements = 1 Point\n- 80 engagements = 2 Points\n\n互动定义：\n- Facebook：likes + comments + shares\n- Instagram：likes + comments + shares + saves\n- Pinterest：likes + comments + saves\n- X：likes + comments + reposts + bookmarks\n- Reddit：upvotes + comments\n\n每条作品独立计算，多条作品的数据不能合并。YouTube 的 20 秒是推荐视频长度，不是最低要求。Pinterest Saves 需要填写数值并上传 analytics 截图；无法验证的 Saves 不计分，伪造证明可能受到处罚。"
+          },
+          "en": {
+            "q": "How are points calculated?",
+            "a": "**TikTok / YouTube: views on each post**\n- 200 views = 1 Point\n- 400 views = 2 Points\n\n**Facebook / Instagram / Pinterest / X / Reddit: engagements on each post**\n- 40 engagements = 1 Point\n- 80 engagements = 2 Points\n\nEngagement definitions:\n- Facebook: likes + comments + shares\n- Instagram: likes + comments + shares + saves\n- Pinterest: likes + comments + saves\n- X: likes + comments + reposts + bookmarks\n- Reddit: upvotes + comments\n\nEvery post is scored independently; metrics from different posts are not combined. The 20-second YouTube note is a recommended video length, not a minimum. Pinterest Saves require an entered total and an analytics screenshot. Unverified Saves do not count, and falsified evidence may result in penalties."
+          }
+        },
+        {
+          "id": "Q28",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "一个帖子既有视频又有图片，怎么算？",
+            "a": "按发布平台规定的计分指标计算，不是自行选择数据更高的指标：\n- TikTok / YouTube：按播放量计算\n- Facebook / Instagram / Pinterest / X / Reddit：按互动量计算\n\n不会同时按播放量和互动量重复计分。"
+          },
+          "en": {
+            "q": "How is a post containing both video and images scored?",
+            "a": "The scoring metric is determined by the publishing platform, not by whichever metric is higher:\n- TikTok / YouTube: calculated by views\n- Facebook / Instagram / Pinterest / X / Reddit: calculated by engagements\n\nA post is not scored twice using both views and engagements."
+          }
+        },
+        {
+          "id": "Q56",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "“40 互动”是总互动还是单条互动？",
+            "a": "40 互动是指 **单条作品**达到 40 互动，该作品获得 1 分；单条作品达到 80 互动，该作品获得 2 分。\n\n互动数据不会把多条作品合并后再计算。\n\n15 条只是持续创作奖励的作品数量门槛，不是积分作品数量上限。"
+          },
+          "en": {
+            "q": "Does “40 engagements” mean total engagement or engagement on one post?",
+            "a": "It means **one individual post** must reach 40 engagements to earn 1 Point; one individual post reaching 80 engagements earns 2 Points.\n\nEngagement from multiple posts is not combined before scoring.\n\nThe 15-post requirement is only the threshold for the Continuous Creation Bonus; it is not a maximum number of posts that can earn content points."
+          }
+        },
+        {
+          "id": "Q22",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [
+              "一个月多少积分算正常？"
+            ],
+            "en": [
+              "How many points per month is normal?"
+            ]
+          },
+          "zh": {
+            "q": "积分上限是多少？额外奖励计入吗？",
+            "a": "内容积分采用 20/40 分层封顶规则。\n\n周边开箱、创作者招募宣传、新人和推荐等额外奖励，在内容积分封顶计算完成后单独添加，不占用内容积分上限。具体奖励条件以当月公告和后台活动配置为准。"
+          },
+          "en": {
+            "q": "What is the point cap? Do bonus rewards count toward it?",
+            "a": "Content points use the 20/40 tiered cap rule.\n\nMerchandise-unboxing, creator-recruitment promotion, new-creator, referral, and other bonuses are added separately after the content-point cap is applied. They do not use the content-point allowance. Specific conditions follow the current month's announcement and portal activity settings."
+          }
+        },
+        {
+          "id": "Q31",
+          "aliasIds": [
+            "Q29",
+            "Q51"
+          ],
+          "searchAliases": {
+            "zh": [
+              "持续创作奖励需要每条都达到 40 互动吗？",
+              "持续创作奖励需要每条都达到 40 互动吗？"
+            ],
+            "en": [
+              "Does every post need 40 engagements for the Continuous Creation Bonus?",
+              "Does every post need 40 engagements for the Continuous Creation Bonus?"
+            ]
+          },
+          "zh": {
+            "q": "持续创作奖励是什么？每条作品都要达到计分门槛吗？",
+            "a": "不需要每条作品达到 40 互动或 200 播放。当月提交 **至少 15 条有效作品**即可获得：\n- Premium Monthly Card ×1\n- Shelly Coin ×500\n- Gold ×1000\n\n该奖励与内容积分分开计算。Merchandise Showcase、Creator Program Promotion 等 `Bonus Showcase` 额外奖励帖不计入 15 条有效作品。"
+          },
+          "en": {
+            "q": "What is the Continuous Creation Bonus? Must every post reach a scoring threshold?",
+            "a": "No individual post needs 40 engagements or 200 views for this bonus. Submit **at least 15 valid posts** during the month to receive:\n- Premium Monthly Card ×1\n- Shelly Coin ×500\n- Gold ×1000\n\nThis reward is separate from content points. `Bonus Showcase` posts, including Merchandise Showcase and Creator Program Promotion bonus posts, do not count toward the 15 valid posts."
+          }
+        },
+        {
+          "id": "Q42",
+          "aliasIds": [
+            "Q57"
+          ],
+          "searchAliases": {
+            "zh": [
+              "新人奖励是什么？"
+            ],
+            "en": [
+              "What is the new-creator bonus?"
+            ]
+          },
+          "zh": {
+            "q": "新人奖励是什么？",
+            "a": "新人月是加入项目后的 **第一个完整自然月（T+1）**。\n\n例如：6 月加入，7 月是新人月；7 月加入，8 月是新人月。这样可以避免月初和月末加入的创作者参与时间不公平。\n\n新人在新人月获得 **至少 5 个纯内容分** 后，可获得一次性 **+2 Points**。该奖励每位创作者只能领取一次；逾期投稿不会追溯补发新人奖励。具体活动条件以当月公告和后台配置为准。"
+          },
+          "en": {
+            "q": "What is the new-creator bonus?",
+            "a": "A creator's new-creator month is the **first full calendar month after joining (T+1)**.\n\nFor example, if you join in June, July is your new-creator month; if you join in July, August is your new-creator month. This prevents unfair participation time differences between creators who join early or late in a month.\n\nEarn **at least 5 pure content points** during your new-creator month to receive a one-time **+2 Points** bonus. Each creator may receive this benefit only once, and overdue submissions do not receive retroactive bonus points. Specific conditions follow the current month's announcement and Portal settings."
+          }
+        },
+        {
+          "id": "Q67",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "发布周边开箱或创作者招募宣传有额外积分吗？",
+            "a": "可以。官方周边开箱内容和符合要求的 Creator Program 介绍或宣传帖可获得 **+1 bonus point**。该奖励单独计算，不占用每月内容积分上限。\n\n当前可以提交 Creator Program 申请；具体奖励资格以当月公告和 Portal 活动设置为准。`Bonus Showcase` 额外奖励帖不计入持续创作奖励要求的 15 条有效作品。"
+          },
+          "en": {
+            "q": "Can merchandise unboxing or Creator Program promotion posts earn bonus points?",
+            "a": "Yes. Official merchandise-unboxing content and eligible posts introducing or promoting the Creator Program can earn **+1 bonus point**. This bonus is calculated separately and does not use the monthly content-point cap.\n\nCreator Program applications are currently accepted. Specific eligibility follows the current announcement and Portal activity settings. `Bonus Showcase` posts do not count toward the 15 valid posts required for the Continuous Creation Bonus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "rewards-delivery",
+      "icon": "🎁",
+      "labels": {
+        "zh": "五、兑换与配送",
+        "en": "5. Rewards & Delivery"
+      },
+      "items": [
+        {
+          "id": "Q23",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "奖励有哪些？",
+            "a": "当前兑换选项：\n- **Option A：5 Points → 3 Random Merchandise Items**\n- **Option B：2 Points → 10 USD Digital Gift Card**，可选择 Google Play Gift Card、Apple Gift Card 或 Razer Gold\n- **Option C：1 Point → 450 Diamonds**\n\n每次兑换只能选择 **一种奖励类型**，但可以选择对应数量。具体卡种、面额和地区可用性以 Creator Portal 当期显示为准。未使用的积分会保留到之后使用。"
+          },
+          "en": {
+            "q": "What rewards are available?",
+            "a": "Current redemption options:\n- **Option A: 5 Points → 3 Random Merchandise Items**\n- **Option B: 2 Points → 10 USD Digital Gift Card**, with Google Play Gift Card, Apple Gift Card, or Razer Gold available\n- **Option C: 1 Point → 450 Diamonds**\n\nEach redemption can include only **one reward type**, but you may select the corresponding quantity. Available card types, values, and regional availability follow the options currently shown in the Creator Portal. Unused points remain available for future redemption periods."
+          }
+        },
+        {
+          "id": "Q27",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "最低多少积分可以兑换？",
+            "a": "最低 1 Point 可以兑换，对应 450 Diamonds。其他奖励所需积分请查看当前兑换选项。"
+          },
+          "en": {
+            "q": "What is the minimum number of points required to redeem?",
+            "a": "The minimum redemption is 1 Point, which can be exchanged for 450 Diamonds. See the current redemption options for the point requirements of other rewards."
+          }
+        },
+        {
+          "id": "Q24",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "一个兑换期可以兑换多次吗？一次能兑换多少？提交后还能修改吗？",
+            "a": "每个兑换期只能提交一个兑换订单。当前社区尚未达到 300 名活跃创作者里程碑时，每个订单只能选择 **一种奖励类型**；达到里程碑后，系统才会开放一次选择两种奖励类型。\n\n只要可用积分足够，同一种奖励的兑换数量没有额外上限。\n\n如果订单状态仍为 `Pending`，并且兑换期尚未结束，可前往 Creator Portal 的 `My Orders`，点击 `Edit Reward Selection` 修改。新选择会完整替换原选择。订单进入 `Processing` 后不能再修改。"
+          },
+          "en": {
+            "q": "Can I redeem more than once, how much can I redeem, and can I edit an order?",
+            "a": "You may submit only one redemption order per redemption period. Until the community reaches the 300-active-creator milestone, each order may contain only **one reward type**. The system will unlock two reward types after the milestone is reached.\n\nThere is no additional quantity limit for one reward type as long as you have enough available points.\n\nIf the order is still `Pending` and the redemption period remains open, go to `My Orders` in the Creator Portal and select `Edit Reward Selection`. The new selection completely replaces the previous one. Once the order is `Processing`, it can no longer be edited."
+          }
+        },
+        {
+          "id": "Q25",
+          "aliasIds": [
+            "Q49"
+          ],
+          "searchAliases": {
+            "zh": [
+              "积分可以攒着不兑换吗？会过期吗？"
+            ],
+            "en": [
+              "Can I save points without redeeming them? Do they expire?"
+            ]
+          },
+          "zh": {
+            "q": "没用完的积分还在吗？",
+            "a": "会保留。未兑换的积分和兑换后剩余积分都会继续保存在账户中，不会在月初自动清零。创作者可以在之后的兑换期继续使用。"
+          },
+          "en": {
+            "q": "Do unused points carry over?",
+            "a": "Yes. Unredeemed points and any points remaining after redemption stay in your account and do not reset automatically at the beginning of the month. You can use them in a future redemption period."
+          }
+        },
+        {
+          "id": "Q26",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "什么时候结算和兑换？",
+            "a": "每月作品提交、结算通知和兑换截止日期，以 `📢｜yoyo-bulletin-board` 频道的当月公告为准。\n\n作品由后台审核，Agent 完成算分并导入积分后，Seraphina’s Bot 通常会发送结算通知。Discord 隐私或账号设置可能导致私信无法送达，因此请同时登录 Creator Portal 查看积分余额和兑换状态；Portal 中的数据是主要查询依据。错过兑换截止日期的积分会保留到之后使用。"
+          },
+          "en": {
+            "q": "When are settlement and redemption?",
+            "a": "Monthly submission, settlement notification, and redemption deadlines follow the current month's announcement in `📢｜yoyo-bulletin-board`.\n\nAfter backend review, an Agent calculates and imports the points, and Seraphina's Bot normally sends a settlement notification. Discord privacy or account settings may prevent that DM from arriving, so also check your balance and redemption status in the Creator Portal; the Portal is the primary place to verify settlement data. Points remain available if the redemption deadline is missed."
+          }
+        },
+        {
+          "id": "Q53",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "领取实体周边需要提供什么信息？",
+            "a": "请填写 Full Legal Name、Street Address 或 P.O. Box、Apartment/Suite/Unit/Box Number、City、State/Province、Postal Code、Country 和 Phone Number。\n\n实体奖励可能由 USPS 或当地邮政配送，不一定使用 UPS、FedEx 或 DHL。地址必须完整并能接收普通邮件；美国及其属地如住宅地址不能接收 USPS，请填写有效 P.O. Box。\n\n地址之后可以在 Creator Portal 修改，但必须在当月订单汇总和发货前确认最终资料。因地址不完整、错误或无法投递而退回的国际包裹，Creator Program 团队无法重新处理或补寄。"
+          },
+          "en": {
+            "q": "What information is required for physical merchandise delivery?",
+            "a": "Enter your Full Legal Name, Street Address or P.O. Box, Apartment/Suite/Unit/Box Number, City, State/Province, Postal Code, Country, and Phone Number.\n\nPhysical rewards may be delivered by USPS or another local postal service, not only UPS, FedEx, or DHL. The address must be complete and able to receive regular mail. In the United States or a U.S. territory, provide a valid P.O. Box if the residential address cannot receive USPS mail.\n\nYou can edit the address later in the Creator Portal, but confirm the final details before monthly orders are collected and shipping is processed. International packages returned because of incomplete, incorrect, or undeliverable information cannot be processed or resent by the Creator Program team."
+          }
+        },
+        {
+          "id": "Q55",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "Google Play、Apple Gift Card 和 Razer Gold 应该怎么选？",
+            "a": "根据实际使用的账户、平台和国家/地区选择，而不是只看手机型号。\n\n- Google Play：用于支持的 Google Play 账户和地区\n- Apple Gift Card：卡片地区必须与 Apple Account 国家/地区匹配\n- Razer Gold：需要使用支持该卡种的账户和地区\n\n兑换前请确认账户地区和用途。礼品卡发放后通常不能更换卡种、地区或退款。"
+          },
+          "en": {
+            "q": "How should I choose between Google Play, Apple Gift Card, and Razer Gold?",
+            "a": "Choose based on the account, platform, and country or region where you will actually use the card, not only the phone model.\n\n- Google Play: for a supported Google Play account and region\n- Apple Gift Card: the card region must match the Apple Account country or region\n- Razer Gold: requires an account and region that support the issued card\n\nConfirm the account region and intended use before redeeming. Issued gift cards normally cannot be changed to another type or region and cannot be refunded."
+          }
+        },
+        {
+          "id": "Q62",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "奖励什么时候发？在哪里查看？",
+            "a": "奖励发放时间以 `📢｜yoyo-bulletin-board` 的当月公告为准。\n\n- Diamonds 和其他游戏内奖励：查看游戏内邮箱\n- Google Play、Apple 或 Razer Gold 等数字礼品卡代码：查看 Creator Portal 的 `My Orders`\n- 实体周边物流单号：查看 Creator Portal 的 `My Orders`\n\nDiscord 隐私或账号设置可能阻止 Seraphina’s Bot 的结算私信。即使没有收到私信，也请登录 Creator Portal 查看积分、兑换状态和订单信息。实体周边从中国发出，国际配送可能需要时间。超过公告时间仍未收到时，请前往 `📪｜town-service-station` 咨询。"
+          },
+          "en": {
+            "q": "When are rewards distributed, and where can I find them?",
+            "a": "Reward delivery timing follows the current month's announcement in `📢｜yoyo-bulletin-board`.\n\n- Diamonds and other in-game rewards: check your in-game mailbox\n- Google Play, Apple, or Razer Gold digital gift card codes: check `My Orders` in the Creator Portal\n- Merchandise tracking numbers: check `My Orders` in the Creator Portal\n\nDiscord privacy or account settings may prevent settlement DMs from Seraphina's Bot from arriving. Even without a DM, log in to the Creator Portal to check your points, redemption status, and order information. Merchandise ships from China, so international delivery may take time. If a reward is still missing after the announced time, ask in `📪｜town-service-station`."
+          }
+        },
+        {
+          "id": "Q70",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "没有收到 Seraphina’s Bot 的结算私信怎么办？",
+            "a": "Discord 隐私或账号设置可能阻止 Seraphina’s Bot 发送私信。请直接登录 Creator Portal 查看积分余额和兑换状态；Portal 是结算数据的主要查询入口。\n\n如果 Portal 数据也有问题，请先私信 Seraphina’s Bot；仍无法解决时，再前往 `📪｜town-service-station` 咨询。"
+          },
+          "en": {
+            "q": "What should I do if I didn't receive a settlement DM from Seraphina's Bot?",
+            "a": "Discord privacy or account settings may prevent Seraphina's Bot from sending you a DM. Log in to the Creator Portal and check your point balance and redemption status directly; the Portal is the primary source for settlement data.\n\nIf the Portal data also appears incorrect, DM Seraphina's Bot first. If the issue remains unresolved, ask in `📪｜town-service-station`."
+          }
+        },
+        {
+          "id": "Q71",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "数字礼品卡代码无效、金额不完整或币种不同时怎么办？",
+            "a": "数字礼品卡按 **10 USD 等值**发放。根据卡种、国家和地区，实际可能显示对应的当地货币金额。Google Play、Apple Gift Card 和 Razer Gold 都可能有账户和地区限制。\n\n如果代码无效、金额不完整、缺失或地区错误，请保留错误页面截图，但遮住完整礼品卡代码，然后私信 Seraphina’s Bot 并说明有问题的订单。不要在 Discord 发送或截图公开完整代码。"
+          },
+          "en": {
+            "q": "What if a digital gift card code fails, the value is incomplete, or the currency is different?",
+            "a": "Digital gift cards are issued at a **$10 USD equivalent** value. Depending on the card type, country, and region, the displayed amount may use the corresponding local currency. Google Play, Apple Gift Card, and Razer Gold may all have account and regional restrictions.\n\nIf a code is invalid, incomplete, missing, or issued for the wrong region, keep a screenshot of the error page with the full code hidden, then DM Seraphina's Bot and identify the affected order. Never send or publicly screenshot the complete code in Discord."
+          }
+        }
+      ]
+    },
+    {
+      "id": "referral-tier",
+      "icon": "🏆",
+      "labels": {
+        "zh": "六、推荐与等级",
+        "en": "6. Referral & Tier"
+      },
+      "items": [
+        {
+          "id": "Q37",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "推荐朋友加入有奖励吗？",
+            "a": "普通推荐中，朋友通过审核并正式成为 KOC 创作者后，推荐人可获得 **+1 bonus point**，在月度积分结算时添加，且不占内容积分上限。\n\n朋友注册时应填写推荐人的准确 **Discord username**。如果推荐人拥有个人邀请链接或 Referral Invite Code，朋友必须在第一次注册时填写对应邀请码。普通 Discord username 推荐和个人邀请码属于不同流程，注册完成后不能补填或追溯关联。特殊推荐活动以最新公告为准。"
+          },
+          "en": {
+            "q": "Is there a reward for referring friends?",
+            "a": "For a regular referral, the referrer becomes eligible for **+1 bonus point** after the referred friend passes review and officially joins as a KOC creator. The point is added during monthly settlement and does not use the content-point cap.\n\nThe friend should enter the referrer's exact **Discord username** during registration. If the referrer has a personal invitation link or Referral Invite Code, the friend must enter the matching code during their first registration. Regular Discord-username referrals and personal invite codes are tracked separately and cannot be added or linked retroactively after registration. Special referral events follow the latest announcement."
+          }
+        },
+        {
+          "id": "Q66",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "Gold 和 Platinum Creator 怎么升级？",
+            "a": "从 **2026 年 9 月作品**开始：\n- Gold Creator：连续 2 个月，每月至少 20 content points\n- Platinum Creator：连续 3 个月，每月至少 40 content points\n\n只计算 content points；bonus points 和结转余额不计入升级门槛。2026 年 8 月及以前进度按旧规则处理，已获得等级不会追溯取消。\n\n**2026 年 12 月临时例外：**由于当月创作周期缩短，进入 12 月时距离 Platinum 只差一个合格月份的 Gold Creator，即使 12 月未达到 40 content points，也会保留原有连续进度，不会重新开始累计。"
+          },
+          "en": {
+            "q": "How do I become a Gold or Platinum Creator?",
+            "a": "Starting with **September 2026 work**:\n- Gold Creator: earn at least 20 content points per month for 2 consecutive months\n- Platinum Creator: earn at least 40 content points per month for 3 consecutive months\n\nOnly content points count. Bonus points and carried-over balances are excluded. Progress from August 2026 and earlier follows the old rules, and existing tiers will not be revoked retroactively.\n\n**Temporary December 2026 exception:** Because the work period is shorter, a Gold Creator who entered December only one qualifying month away from Platinum keeps their existing consecutive progress even if they do not reach 40 content points in December. Their progress does not restart."
+          }
+        }
+      ]
+    },
+    {
+      "id": "support-privacy",
+      "icon": "🛟",
+      "labels": {
+        "zh": "七、客服与安全",
+        "en": "7. Support & Privacy"
+      },
+      "items": [
+        {
+          "id": "Q39",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [
+              "我可以宣传自己的 Instagram 账号吗？"
+            ],
+            "en": [
+              "Can I promote my own Instagram account?"
+            ]
+          },
+          "zh": {
+            "q": "Discord 里可以发什么？",
+            "a": "可以分享作品、交流创作、讨论游戏和提供设计技巧。不要发布广告或第三方推广、刷屏、人身攻击，或泄露内部奖励、任务和未公开信息。完整规则以 Discord 的规则频道为准。"
+          },
+          "en": {
+            "q": "What can I post in Discord?",
+            "a": "You may share work, discuss creation and the game, and offer design tips. Do not post ads or third-party promotions, spam, personal attacks, or leaked internal rewards, tasks, or unreleased information. Follow the full rules in the Discord rules channel."
+          }
+        },
+        {
+          "id": "Q40",
+          "aliasIds": [
+            "Q60"
+          ],
+          "searchAliases": {
+            "zh": [
+              "有问题应该找谁？"
+            ],
+            "en": [
+              "Who should I contact if I have a question?"
+            ]
+          },
+          "zh": {
+            "q": "有问题找谁？",
+            "a": "请先搜索本 FAQ；仍有问题时，优先私信 **Seraphina’s Bot**。机器人可以回答常见规则，并查询你自己的登录、积分、等级、奖励、配送、投稿和截止日期记录。\n\n如果机器人无法解决，再前往 `📪｜town-service-station`。验证码、礼品卡代码、System ID、地址和电话号码不得发到公开频道；需要这些敏感信息时请私下联系 Seraphina。"
+          },
+          "en": {
+            "q": "Who should I ask for help?",
+            "a": "Search this FAQ first. If you still need help, send **Seraphina's Bot** a direct message. The Bot can answer common rule questions and check your own login, points, tier, rewards, delivery, submissions, and deadline records.\n\nIf the Bot cannot resolve the issue, post in `📪｜town-service-station`. Never post verification codes, gift card codes, System IDs, addresses, or phone numbers publicly; contact Seraphina privately when sensitive information is required."
+          }
+        }
+      ]
+    },
+    {
+      "id": "current-notices",
+      "icon": "📅",
+      "labels": {
+        "zh": "八、当前公告",
+        "en": "8. Current Notices"
+      },
+      "items": [
+        {
+          "id": "Q76",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "2026 年 12 月的特殊投稿时间是什么？",
+            "a": "**仅适用于 2026 年 12 月：**\n- 有效作品发布期：12 月 1–20 日（UTC-7）\n- Creator Portal 投稿期：12 月 17–20 日（UTC-7）\n\n12 月 20–31 日发布的冬季文化节日主题作品，请保留公开链接，可作为 2027 年 1 月的额外主题投稿并计入 1 月积分。主题不限于 Christmas，也包括 Yule、Hanukkah、Bodhi Day、Kwanzaa 等冬季文化节日。"
+          },
+          "en": {
+            "q": "What is the special December 2026 submission schedule?",
+            "a": "**This applies only to December 2026:**\n- Eligible work period: December 1–20 (UTC-7)\n- Creator Portal submission window: December 17–20 (UTC-7)\n\nKeep the public links for winter cultural holiday works posted from December 20–31. They may be submitted as a special bonus themed submission for January 2027 and count toward January points. The theme is not limited to Christmas; Yule, Hanukkah, Bodhi Day, Kwanzaa, and other winter cultural holidays are also eligible."
+          },
+          "temporary": true,
+          "activeUntil": "2027-01-31T23:59:59-08:00"
+        },
+        {
+          "id": "Q77",
+          "aliasIds": [],
+          "searchAliases": {
+            "zh": [],
+            "en": []
+          },
+          "zh": {
+            "q": "12 月周期缩短会让 Gold Creator 的 Platinum 进度清零吗？",
+            "a": "不会。**仅适用于 2026 年 12 月：**进入 12 月时距离 Platinum 只差一个合格月份的 Gold Creator，即使因缩短周期未达到 40 个内容分，也会保留之前的连续进度，不会重新开始累计。"
+          },
+          "en": {
+            "q": "Will the shortened December reset a Gold Creator's Platinum progress?",
+            "a": "No. **This exception applies only to December 2026:** A Gold Creator who entered December only one qualifying month away from Platinum keeps their previous consecutive progress even if they do not reach 40 content points during the shortened December period. Their progress does not restart."
+          },
+          "temporary": true,
+          "activeUntil": "2026-12-31T23:59:59-08:00"
+        }
+      ]
+    }
+  ]
+}
